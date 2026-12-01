@@ -20,7 +20,7 @@
     "test:e2e:update": "playwright test --update-snapshots"
   },
   "dependencies": {
-    "@awesome.me/webawesome": "^3.14.0"
+    "@awesome.me/webawesome": "^3.15.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
@@ -28,7 +28,7 @@
     "@types/node": "^26.6.6",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
-    "typescript": "^5.9.3",
+    "typescript": "^7.0.2",
     "vite": "^8.3.8"
   }
 }
